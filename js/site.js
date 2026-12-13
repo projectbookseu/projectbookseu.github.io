@@ -41,6 +41,15 @@
         ['04', 'Four regions, up close', 'Τέσσερις περιοχές, από κοντά']
       ])
     },
+    listing: {
+      no: 'No. 04', pdf: { en: 'files/Listing-Kit-Sample-EN.pdf', el: 'files/Listing-Kit-Sample-EL.pdf' },
+      title: { en: 'Listing Kit · example', el: 'Listing Kit · παράδειγμα' },
+      pages: pg('listing', [
+        ['01', 'Cover · the layout', 'Εξώφυλλο · η διαρρύθμιση'],
+        ['03', 'The plan, furnished to scale', 'Η κάτοψη, επιπλωμένη υπό κλίμακα'],
+        ['02', 'Will it fit? · location and viewing', 'Χωράει; · τοποθεσία και επίσκεψη']
+      ])
+    },
     catalogue: {
       no: 'No. 02', pdf: 'files/Example-Project-Catalogue.pdf',
       title: { en: 'Project Book · example', el: 'Βιβλίο Έργου · παράδειγμα' },
@@ -84,6 +93,9 @@
     'work.b5.f': 'Οριζόντιος e-κατάλογος · 39 σελ.', 'work.b5.i': 'Χάρτης τοποθεσίας, τύποι διαμερισμάτων, κατόψεις, στοιχεία έργου', 'work.b5.e': 'Αγγλικά · χωρίς το όνομα της μάρκας',
     'work.b2.t': 'Φυλλάδιο Περιοχών',
     'work.b2.d': 'Το κομμάτι του βιβλίου που μένει στο χέρι του αγοραστή μετά τη συνάντηση. Τρίπτυχο Α4, έτοιμο για εκτύπωση, με QR που οδηγεί στο πλήρες βιβλίο και χώρο για τη σφραγίδα του γραφείου.',
+    'work.b6.t': 'Listing Kit · παράδειγμα',
+    'work.b6.d': 'Ένα διαμέρισμα, τέσσερις σελίδες, με τη μάρκα του γραφείου. Κάθε δωμάτιο μετρημένο, η κάτοψη επιπλωμένη υπό κλίμακα: οι ερωτήσεις της επίσκεψης απαντημένες πριν κλειστεί καν.',
+    'sv.2.ex': 'Δείτε ένα παράδειγμα φακέλου',
     'work.b5.t': 'Βιβλίο Έργου · παράδειγμα',
     'work.b5.d': 'Βιβλίο οικιστικού έργου, χωρίς το όνομα της μάρκας. Χάρτης τοποθεσίας, η καθημερινή ζωή στα σπίτια, κάθε τύπος διαμερίσματος ξανασχεδιασμένος και συγκριτικά, και το έργο σε αριθμούς.',
     'work.b3.t': 'Δύο βεράντες, ένα τραπέζι', 'work.b3.d': 'Ποια βεράντα χωράει πραγματικά τέσσερα άτομα; Ίδια κλίμακα, μετρημένος χώρος, στα αγγλικά και στα ελληνικά.',
@@ -277,7 +289,7 @@
     R.book = BOOKS[key]; R.i = start;
     $('#readerNo').textContent = R.book.no;
     $('#readerTitle').textContent = R.book.title[lang];
-    $('#readerPdf').href = R.book.pdf;
+    $('#readerPdf').href = typeof R.book.pdf === 'object' ? R.book.pdf[lang] : R.book.pdf;
     const th = $('#readerThumbs'); th.innerHTML = '';
     R.book.pages.forEach((p, k) => {
       const b = document.createElement('button');
