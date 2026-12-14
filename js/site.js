@@ -108,12 +108,12 @@
     'page.n4t': 'Ένα επιχείρημα για επανάληψη', 'page.n4d': 'Κάθε δελτίο κλείνει με τη μία φράση που η ομάδα πωλήσεων πρέπει να πει δυνατά στην επίσκεψη.',
     'page.n5t': 'Πάντα προσανατολισμένοι', 'page.n5d': 'Ο ίδιος χάρτης του νησιού επιστρέφει σε κάθε κεφάλαιο, ώστε ο αναγνώστης να μη χάνει το νήμα στις 24 σελίδες.',
     'st.eyebrow': 'Κεφάλαιο III · Μελέτες ιδέας', 'st.title': 'Βοηθήστε τον αγοραστή να <em>αποφασίσει,</em> όχι μόνο να θαυμάσει.',
-    'st.lead': 'Δύο μέθοδοι που χρησιμοποιούμε όταν ένα έργο έχει πολλά παρόμοια σπίτια. Οι κατόψεις, οι μονάδες και τα νούμερα παρακάτω είναι φανταστικά, σχεδιασμένα από το Project Books για να δείξουν την ιδέα — δεν είναι έργο πελάτη.',
+    'st.lead': 'Μια μέθοδος που χρησιμοποιούμε όταν ένα έργο έχει πολλά παρόμοια σπίτια. Οι κατόψεις, οι μονάδες και τα νούμερα παρακάτω είναι φανταστικά, σχεδιασμένα από το Project Books για να δείξουν την ιδέα — δεν είναι έργο πελάτη.',
     'st.a.toggle': 'Καρέκλες τραβηγμένες πίσω', 'st.a.fine': 'Και οι δύο κατόψεις στην ίδια κλίμακα. Τραπέζι 140 × 80 cm, 60 cm χώρος για καρέκλα σε κάθε πλευρά. Σε ένα πραγματικό βιβλίο, ανοίγματα θυρών, κολόνες και καθαρές διαστάσεις προέρχονται μόνο από εγκεκριμένα σχέδια.',
     'st.b.q': 'Ποια σπίτια στην πλευρά της θάλασσας είναι ακόμη διαθέσιμα;', 'st.b.a': 'Ένα φανταστικό εξαώροφο κτίριο με τέσσερα σπίτια ανά όροφο. Φιλτράρετε και διαλέξτε ένα σπίτι πάνω στο μοντέλο.',
     'st.b.all': 'Όλα', 'st.b.b1': '1 υπν.', 'st.b.b2': '2 υπν.', 'st.b.b3': '3 υπν.', 'st.b.free': 'Μόνο διαθέσιμα',
     'st.b.empty': 'Επιλέξτε ένα σπίτι στο κτίριο.', 'st.b.l1': 'Διαθέσιμο', 'st.b.l2': 'Κρατημένο', 'st.b.l3': 'Πωλημένο',
-    'sv.eyebrow': 'Κεφάλαιο IV · Τι φτιάχνουμε', 'sv.title': 'Τρεις τρόποι να ξεκινήσετε. <em>Ένα επίπεδο.</em>',
+    'sv.eyebrow': 'Κεφάλαιο IV · Τι φτιάχνουμε', 'sv.title': 'Δύο τρόποι να ξεκινήσετε. <em>Ένα επίπεδο.</em>',
     'sv.lead': 'Ξεκινήστε με ένα μόνο ακίνητο ή αναθέστε ολόκληρο το βιβλίο. Κάθε προσφορά ορίζεται σταθερά πριν ξεκινήσει η δουλειά, σε ευρώ.',
     'sv.1.t': 'Το Βιβλίο Έργου', 'sv.1.s': 'Για κατασκευαστές που λανσάρουν ή επαναπροωθούν ένα έργο', 'sv.1.tag': 'Βασική',
     'sv.1.d': 'Τα σχέδια, οι απεικονίσεις και τα τεχνικά σας στοιχεία γίνονται μια ιστορία πώλησης: τοποθεσία, καθημερινή ζωή, τύποι κατοικιών και τεχνική περίληψη, με τη σειρά που ρωτούν οι αγοραστές. Όσες σελίδες χρειάζεται το έργο — δεκαπέντε ή σαράντα πέντε.',
@@ -128,12 +128,15 @@
     'sv.x.note': 'Οι τιμές ιδρυτικού πελάτη ισχύουν για τους τρεις πρώτους πελάτες μας στην Κύπρο, με αντάλλαγμα την άδεια να δείξουμε τη δουλειά και μια σύντομη αξιολόγηση, αν μείνετε ικανοποιημένοι. Οι τιμές δεν περιλαμβάνουν ΦΠΑ και περιλαμβάνουν δύο κύκλους διορθώσεων. Κάθε προσφορά ορίζεται σταθερά μετά από ένα σύντομο τηλεφώνημα.',
     'sv.from': 'από', 'sv.pf': 'Ιδρυτικός πελάτης', 'sv.ps': 'Κανονική',
     'sv.1.r1': '8 σελίδες', 'sv.1.r2': '12–16 σελίδες', 'sv.1.r3': '30–45 σελίδες', 'sv.1.r4': 'Κάθε επιπλέον γλώσσα',
-    'lg.price': 'Τα αγγλικά και τα ελληνικά περιλαμβάνονται. Κάθε επιπλέον γλώσσα, ανά έκδοση: Βιβλίο Έργου από <span data-eur="120">120 €</span>, Πακέτο Αγγελίας <span data-eur="80">80 €</span>, φυλλάδιο <span data-eur="60">60 €</span>, Διαδραστική Παρουσίαση <span data-eur="190">190 €</span>, σετ Instagram <span data-eur="40">40 €</span>. Γραφές από δεξιά προς αριστερά +<span data-eur="100">100 €</span>. Τιμές ιδρυτικού πελάτη, χωρίς ΦΠΑ.',
+    'lg.price': 'Τα αγγλικά και τα ελληνικά περιλαμβάνονται. Κάθε επιπλέον γλώσσα, ανά έκδοση: Βιβλίο Έργου από <span data-eur="120">120 €</span>, Πακέτο Αγγελίας <span data-eur="80">80 €</span>, φυλλάδιο <span data-eur="60">60 €</span>, σετ Instagram <span data-eur="40">40 €</span>. Γραφές από δεξιά προς αριστερά +<span data-eur="100">100 €</span>. Τιμές ιδρυτικού πελάτη, χωρίς ΦΠΑ.',
     'sv.2.r0': 'Πιλοτικό · πρώτος φάκελος, μία φορά', 'sv.2.r1': 'Πακέτο Αγγελίας',
     'sv.3.r1': 'Ένα κτίριο, έως 40 σπίτια', 'sv.3.r2': 'Φιλοξενία &amp; ενημερώσεις, μηνιαία',
     'sv.k.t': 'Ή ως πακέτο',
     'sv.k1.t': 'Launch', 'sv.k1.s': 'Για έργα με 6–20 σπίτια', 'sv.k1.d': 'Βιβλίο Έργου 12–16 σελίδων, φυλλάδιο έτοιμο για εκτύπωση και τρία carousels για Instagram, φθηνότερα από ό,τι αν τα αγοράζατε χωριστά.',
-    'sv.k2.t': 'Flagship', 'sv.k2.s': 'Για έργα με είκοσι σπίτια και άνω', 'sv.k2.d': 'Ολόκληρο το Βιβλίο Έργου, η Διαδραστική Παρουσίαση, φυλλάδιο και τρία carousels για Instagram.',
+    'sv.k2.t': 'Full Showcase', 'sv.k2.s': 'Για έργα με είκοσι σπίτια και άνω', 'sv.k2.d': 'Ολόκληρο Βιβλίο Έργου 30–45 σελίδων, φυλλάδιο, τρία carousels για Instagram και τρεις εικόνες ψηφιακής επίπλωσης.',
+    'sv.k0.t': 'Starter', 'sv.k0.s': 'Για μικρό έργο ή μια πρώτη δοκιμή', 'sv.k0.d': 'Βιβλίο Έργου 8 σελίδων και φυλλάδιο έτοιμο για εκτύπωση, στα αγγλικά και στα ελληνικά.',
+    'sv.k.sep': 'Χωριστά', 'sv.k.rec': 'Προτείνεται',
+    'sv.soon.t': 'Διαδραστική τρισδιάστατη παρουσίαση', 'sv.soon.d': 'Σύντομα.',
     'lg.eyebrow': 'Κεφάλαιο V · Γλώσσες', 'lg.title': 'Ένα βιβλίο. <em>Στη γλώσσα κάθε αγοραστή.</em>',
     'lg.lead': 'Πρώτα τα αγγλικά, και για την Κύπρο τα ελληνικά. Οι ρωσικές, οι γερμανικές και οι υπόλοιπες εκδόσεις στοιχειοθετούνται με το ίδιο επίπεδο, μαζί και οι γραφές από δεξιά προς αριστερά.',
     'md.eyebrow': 'Κεφάλαιο VI · Μέθοδος', 'md.title': 'Από τα αρχεία σας <em>σε ένα ολοκληρωμένο βιβλίο.</em>',
@@ -417,103 +420,6 @@
   listeners.push(() => { const b = $(`[data-bl="${lang}"]`); if (b && b.getAttribute('aria-pressed') !== 'true') b.click(); });
   let balNarrow = svgB.classList.contains('narrow'), rzT;
   addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(() => { const n = svgB.parentElement.clientWidth < 620; if (n !== balNarrow) { balNarrow = n; drawBalcony(); } }, 150); });
-
-  /* ───────── III-B · availability model ───────── */
-  const svgS = $('#stock'), card = $('#unitCard');
-  const FLOORS = 6, W = 3, D = 2, H = 0.52, PODIUM = 0.42, S = 104, CX = 470, CY = 430;
-  const P = (x, y, z) => [CX + (x - y) * 0.866 * S, CY + (x + y) * 0.5 * S - z * S];
-  const pts = arr => arr.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ');
-  // four homes per floor: A, B on the sea face; C wraps the south-east corner; D on the garden face
-  const TYPES = { A: { beds: 2, int: 84, ver: 16, asp: 'S' }, B: { beds: 1, int: 58, ver: 12, asp: 'S' }, C: { beds: 3, int: 118, ver: 24, asp: 'SE' },
-    D: { beds: 2, int: 86, ver: 14, asp: 'E' } };
-  const statusOf = (f, k) => { const h = (f * 7 + k.charCodeAt(0) * 13) % 10; return h < 5 ? 'free' : h < 7 ? 'res' : 'sold'; };
-  const units = [];
-  const filter = { beds: 'all', free: false };
-  let selected = null;
-  function drawStock() {
-    svgS.innerHTML = '';
-    // ground + shadow
-    const g0 = -0.6, g1x = W + 0.9, g1y = D + 0.9;
-    el('polygon', { points: pts([P(g0, g0, 0), P(g1x, g0, 0), P(g1x, g1y, 0), P(g0, g1y, 0)]), class: 'ground' }, svgS);
-    el('polygon', { points: pts([P(W, 0, 0), P(W + 1.1, 0.3, 0), P(W + 1.1, D + 0.3, 0), P(W, D, 0)]), class: 'shadow' }, svgS);
-    // sea line on the south (y = D side)
-    const sl = el('path', { d: `M${P(-0.5, D + 1.4, 0).join(' ')}L${P(W + 0.6, D + 1.4, 0).join(' ')}`, class: 'sealine' }, svgS);
-    const st = el('text', { x: P(-0.2, D + 2.1, 0)[0], y: P(-0.2, D + 2.1, 0)[1], class: 'sea' }, svgS); st.textContent = UI[lang].sea;
-    // podium
-    el('polygon', { points: pts([P(0, D, 0), P(W, D, 0), P(W, D, PODIUM), P(0, D, PODIUM)]), class: 'slabface', fill: '#22364d' }, svgS);
-    el('polygon', { points: pts([P(W, D, 0), P(W, 0, 0), P(W, 0, PODIUM), P(W, D, PODIUM)]), class: 'slabface', fill: '#1a2b40' }, svgS);
-    const gl = el('text', { x: P(0, D, PODIUM / 2)[0] - 16, y: P(0, D, PODIUM / 2)[1] + 4, class: 'flabel', 'text-anchor': 'end' }, svgS); gl.textContent = UI[lang].ground;
-    units.length = 0;
-    for (let f = 0; f < FLOORS; f++) {
-      const z0 = PODIUM + f * H, z1 = z0 + H - 0.04;
-      // sea face (y = D): one bay per x unit; garden face (x = W): one bay per y unit
-      const L = (x0, x1) => ({ face: 'l', poly: [P(x0, D, z0), P(x1, D, z0), P(x1, D, z1), P(x0, D, z1)],
-        win: [P(x0 + 0.18, D, z0 + 0.1), P(x1 - 0.18, D, z0 + 0.1), P(x1 - 0.18, D, z1 - 0.12), P(x0 + 0.18, D, z1 - 0.12)] });
-      const Rf = (y1, y0) => ({ face: 'r', poly: [P(W, y1, z0), P(W, y0, z0), P(W, y0, z1), P(W, y1, z1)],
-        win: [P(W, y1 - 0.2, z0 + 0.1), P(W, y0 + 0.2, z0 + 0.1), P(W, y0 + 0.2, z1 - 0.12), P(W, y1 - 0.2, z1 - 0.12)] });
-      units.push({ f: f + 1, k: 'A', parts: [L(0.02, 0.98)] });
-      units.push({ f: f + 1, k: 'B', parts: [L(1.02, 1.98)] });
-      units.push({ f: f + 1, k: 'C', parts: [L(2.02, 2.98), Rf(D - 0.02, D - 0.98)] });
-      units.push({ f: f + 1, k: 'D', parts: [Rf(D - 1.02, D - 1.98)] });
-      const fl = el('text', { x: P(0, D, z0 + H / 2)[0] - 16, y: P(0, D, z0 + H / 2)[1] + 4, class: 'flabel', 'text-anchor': 'end', 'data-floor': f + 1 }, svgS);
-      fl.textContent = `${f + 1}`;
-    }
-    units.forEach(u => {
-      u.id = `${u.f}${u.k}`; u.t = TYPES[u.k]; u.st = statusOf(u.f, u.k);
-      const match = (filter.beds === 'all' || String(u.t.beds) === filter.beds) && (!filter.free || u.st === 'free');
-      const pick = () => { if (!match) return; selected = u.id; drawStock(); showUnit(u); };
-      const polys = u.parts.map((p, pi) => {
-        const a = { points: pts(p.poly), class: `u ${p.face} ${u.st}${match ? '' : ' dim'}${selected === u.id ? ' sel' : ''}`, 'data-unit': u.id };
-        if (pi === 0) Object.assign(a, { tabindex: match ? 0 : -1, role: 'button', 'aria-label': `${UI[lang].unit} ${u.id}, ${u.t.beds} ${UI[lang].beds}, ${UI[lang].st[u.st]}` });
-        else a['aria-hidden'] = 'true';
-        const poly = el('polygon', a, svgS);
-        el('polygon', { points: pts(p.win), class: 'win' }, svgS);
-        return poly;
-      });
-      polys.forEach(poly => {
-        poly.addEventListener('click', pick);
-        poly.addEventListener('mouseenter', () => { polys.forEach(q => q.classList.add('hov')); const l = svgS.querySelector(`[data-floor="${u.f}"]`); l && l.classList.add('on'); });
-        poly.addEventListener('mouseleave', () => { polys.forEach(q => q.classList.remove('hov')); const l = svgS.querySelector(`[data-floor="${u.f}"]`); l && l.classList.remove('on'); });
-      });
-      polys[0].addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); const n = svgS.querySelector('.u.sel[tabindex]'); n && n.focus(); } });
-    });
-    // roof
-    const zr = PODIUM + FLOORS * H;
-    el('polygon', { points: pts([P(0, 0, zr), P(W, 0, zr), P(W, D, zr), P(0, D, zr)]), class: 'roof' }, svgS);
-    el('polygon', { points: pts([P(0.4, 0.3, zr), P(1.4, 0.3, zr), P(1.4, 1.0, zr), P(0.4, 1.0, zr)]), fill: '#344a64' }, svgS);
-    if (selected) { const l = svgS.querySelector(`[data-floor="${selected.match(/\d+/)[0]}"]`); l && l.classList.add('on'); }
-  }
-  function showUnit(u) {
-    const L = UI[lang];
-    card.innerHTML = `<div class="uc-head"><b>${L.unit} ${u.id}</b><span class="uc-status ${u.st}">${L.st[u.st]}</span></div>
-      <dl class="uc-grid">
-        <div><dt>${L.beds}</dt><dd>${u.t.beds}</dd></div>
-        <div><dt>${L.floor}</dt><dd>${u.f}</dd></div>
-        <div><dt>${L.internal}</dt><dd>${u.t.int} m²</dd></div>
-        <div><dt>${L.veranda}</dt><dd>${u.t.ver} m²</dd></div>
-        <div><dt>${L.aspect}</dt><dd>${L.asp[u.t.asp]}</dd></div>
-        <div><dt>${L.price}</dt><dd>${L.onreq}</dd></div>
-      </dl>`;
-  }
-  function resetCard() {
-    const u = selected && units.find(x => x.id === selected);
-    if (u) showUnit(u); else card.innerHTML = `<p class="uc-empty">${lang === 'el' ? EL['st.b.empty'] : EN['st.b.empty']}</p>`;
-  }
-  $$('.chips button').forEach(b => b.addEventListener('click', () => {
-    filter.beds = b.dataset.f;
-    $$('.chips button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-    const u = selected && units.find(x => x.id === selected);
-    if (u && filter.beds !== 'all' && String(u.t.beds) !== filter.beds) selected = null;
-    drawStock(); resetCard();
-  }));
-  $('#onlyFree').addEventListener('change', e => {
-    filter.free = e.target.checked;
-    const u = selected && units.find(x => x.id === selected);
-    if (u && filter.free && u.st !== 'free') selected = null;
-    drawStock(); resetCard();
-  });
-  drawStock();
-  listeners.push(() => { drawStock(); resetCard(); });
 
   /* ───────── V · languages ───────── */
   const words = $$('#words li');
